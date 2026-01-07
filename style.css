@@ -1,0 +1,576 @@
+/* Reset CSS Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif; 
+    /* GRADASI KALEM & ELEGAN */
+    background: linear-gradient(to bottom, #ffffff 0%, #f7f7f7 100%); 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ======================================================== */
+/* --- Header & Navbar Utama (Layout: KIRI | LOGO & IKON KANAN) --- */
+/* ======================================================== */
+.main-header {
+    width: 100%;
+    position: relative;
+}
+
+/* Primary Nav: Mengatur semua elemen dalam satu baris */
+.primary-nav {
+    display: flex;
+    /* KUNCI: Dirapatkan ke kiri, Logo akan didorong ke kanan */
+    justify-content: flex-start; 
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.05); 
+}
+
+/* Jika Anda menggunakan gambar logo, gunakan gaya ini */
+.logo img {
+    max-height: 30px; 
+}
+
+/* 1. Logo (Ditempatkan di Kanan, didorong oleh margin-left: auto) */
+.logo {
+    /* KUNCI: Mendorong Logo dan elemen setelahnya (Ikon) ke KANAN JAUH */
+    margin-left: auto; 
+    margin-right: 15px; /* Jarak antara Logo dan Ikon Sosial */
+}
+
+/* Gaya untuk <h1>CESS AUDIO</h1> */
+.logo h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* 2. Navigasi Links (Kiri Jauh) */
+.nav-links-left {
+    display: flex; 
+    align-items: center;
+    gap: 25px; /* Jarak antar link */
+}
+
+.nav-links-left a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    transition: color 0.3s;
+}
+
+/* --- Gaya Khusus untuk Ikon Admin di dalam Menu --- */
+/* Menggantikan style admin link yang lama (border) */
+.nav-links-left .admin-icon-in-menu i {
+    font-size: 18px; /* Ukuran ikon */
+    color: #4CAF50; /* Warna hijau menonjol (Opsional) */
+    transition: color 0.3s;
+}
+
+
+
+
+.nav-links-left .admin-icon-in-menu:hover i {
+    color: #388E3C;
+}
+
+
+/* 3. Ikon Sosial Media (Berdekatan dengan Logo di Kanan Jauh) */
+.nav-icons-right {
+    display: flex; 
+    gap: 20px; 
+    align-items: center;
+}
+
+.nav-icons-right a {
+    font-size: 18px; 
+    color: #333;
+    transition: color 0.3s;
+}
+
+.nav-icons-right a:hover {
+    color: #000; /* Ikon menjadi hitam saat di-hover */
+}
+
+
+/* --- Hero Section (INDEX.HTML) --- */
+.hero-section {
+    position: relative;
+    height: 600px;
+    /* Ganti dengan URL gambar latar hero Anda (Contoh: bglebar.png) */
+    background: url('bglebar.png') no-repeat center center/cover; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    color: #fff;
+}
+
+/* Overlay agar teks terlihat jelas */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.1); 
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 80%;
+    align-self: flex-start;
+    padding-top: 150px; 
+    padding-left: 50px;
+}
+
+.main-heading {
+    font-size: 80px;
+    font-weight: bold;
+    line-height: 0.9;
+    margin-bottom: 15px;
+}
+
+.sub-text {
+    font-size: 16px;
+    max-width: 400px;
+    line-height: 1.5;
+    margin-left: 50%; 
+    border-top: 1px solid #fff;
+    padding-top: 15px;
+}
+
+.customize-btn {
+    position: absolute;
+    top: 150px;
+    right: 50px;
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Product Grid Section (2 KOTAK LANDSCAPE) --- */
+.product-grid {
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px; 
+    padding: 50px;
+    background-color: transparent; /* Transparan agar gradasi body terlihat */
+    max-width: 1200px; 
+    margin: 40px auto; 
+}
+
+.product-card {
+    width: auto; 
+    height: 350px; 
+    background-color: #eee; 
+    border-radius: 8px; 
+    /* EFEK 3D */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    /* End EFEK 3D */
+    position: relative;
+    overflow: hidden; 
+}
+
+/* EFEK 3D HOVER */
+.product-card:hover {
+    transform: scale(1.02); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); 
+    z-index: 5;
+}
+/* END EFEK 3D HOVER */
+
+/* --- Gaya untuk Header Konten Sebelum Grid Produk (NEW) --- */
+.content-header {
+    text-align: center; 
+    padding: 60px 20px 20px 20px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.content-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #000; 
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.content-header p {
+    font-size: 16px;
+    color: #555;
+    margin-top: 10px;
+}
+
+
+/* Gaya untuk gambar dan info produk */
+.product-card img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    border-radius: 8px; 
+}
+
+.product-info {
+    position: absolute;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 0 0 8px 8px;
+    text-align: left;
+}
+/* --- AKHIR PERUBAHAN GRID PRODUK --- */
+
+/* --- Gaya Modal (Pop-up Customize) --- */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6); 
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto; 
+    padding: 30px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 450px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0}
+    to {opacity: 1}
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-content input[type="text"], 
+.modal-content button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.modal-content input[type="text"] {
+    border: 1px solid #ccc;
+}
+
+.modal-content button {
+    background-color: #000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --- Gaya Tambahan untuk TENTANGKAMI.HTML & GALERIPRODUK.HTML --- */
+
+.about-hero-section {
+    position: relative;
+    height: 400px; 
+    /* GANTI INI DENGAN GAMBAR ANDA */
+    background: url('bgnew.png') no-repeat center center/cover; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+.about-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+.about-hero-section h1 {
+    position: relative;
+    z-index: 2;
+    font-size: 50px;
+}
+
+.about-content {
+    padding: 80px 50px;
+    /* GRADASI KREM LEMBUT UNTUK ABOUT US (ELEGAN) */
+    background: linear-gradient(180deg, #ffffff 0%, #fcfbf8 100%); 
+    color: #333; 
+    text-align: center;
+}
+
+.about-content .container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* --- Gaya untuk Peta dan Detail Lokasi (NEW) --- */
+.location-details {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.contact-info, .map-container {
+    width: 100%; 
+}
+
+@media (min-width: 768px) {
+    .contact-info {
+        width: 30%; 
+    }
+    .map-container {
+        width: calc(70% - 30px); 
+    }
+}
+
+.contact-info h3, .map-container h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.contact-info p {
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #444;
+}
+
+.contact-info i {
+    margin-right: 10px;
+    color: #000; 
+}
+
+.map-container iframe {
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.map-note {
+    font-size: 13px;
+    margin-top: 10px;
+    color: #777;
+    text-align: center;
+}
+/* --- Akhir Gaya Lokasi --- */
+
+
+.about-stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.about-stats span {
+    display: block;
+    font-size: 40px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Galeri */
+.gallery-header {
+    text-align: center;
+    padding: 70px 0 70px;
+    background: url('bgtm.jpeg') no-repeat center center/cover;
+    color: #fff; 
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 50px;
+    /* --- LATAR BELAKANG GAMBAR DI GALLERY GRID (BG PUTIH DIGANTI) --- */
+    background: url('bg_tekstur_gelap.jpg') no-repeat center center/cover; /* Pastikan ini nama file Anda */
+}
+
+.gallery-item {
+    background-color: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+    /* EFEK 3D */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    /* End EFEK 3D */
+    border-radius: 5px;
+}
+
+/* EFEK 3D HOVER */
+.gallery-item:hover {
+    transform: translateY(-5px) scale(1.01); 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); 
+    z-index: 10; 
+}
+/* END EFEK 3D HOVER */
+
+.gallery-image {
+    width: 100%;
+    height: 250px;
+    background-color: #fbfafa; 
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+    color: #f0eeee;
+}
+
+.gallery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;  
+    border-radius: 5px;
+}
+
+
+.btn-detail {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #000;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.btn-detail:hover {
+    background-color: #333;
+}
+
+/* Gaya untuk Daftar Spesifikasi Produk */
+.product-specs {
+    list-style: none; /* Hilangkan bullet point default */
+    padding: 0;
+    margin: 15px 0 0;
+    text-align: left;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.product-specs li {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 5px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.product-specs li::before {
+    content: "•"; /* Bullet point kustom */
+    color: #000; /* Warna hitam */
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* Gaya Pemisah Antar Kategori (NEW) */
+hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto; 
+}
+
+
+/* Efek Gelombang Teks (Wave Text) */
+.wave-text {
+  font-size: 60px;
+  font-weight: bold;
+  display: inline-block;
+  color: #fff;
+  letter-spacing: 3px;
+  animation: wave 2s infinite ease-in-out, colorChange 6s infinite linear;
+}
+
+@keyframes colorChange {
+  0% { color: #ff3b3b; }     /* Merah */
+  25% { color: #ffaa00; }    /* Oranye */
+  50%{ color: #b74624;}      /* Warna Baru (Coklat/Oranye Tua) */
+  75% { color: #ff3b3b; }   /* Kembali ke Merah */
+}
+
+.wave-text span {
+  display: inline-block;
+  animation: wave 2s infinite ease-in-out, colorChange 6s infinite linear;
+}
+
+.wave-text span:nth-child(odd) {
+  animation-delay: 0.2s;
+}
+.wave-text span:nth-child(even) {
+  animation-delay: 0.4s;
+}
